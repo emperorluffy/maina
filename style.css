@@ -342,11 +342,6 @@ body.dark-mode .theme-toggle-btn .moon-icon {
   box-shadow: 0 4px 12px rgba(9, 105, 218, 0.15);
 }
 
-.thread-success-popup.fade-out {
-  opacity: 0;
-  transition: opacity 0.5s ease;
-}
-
 .success-avatar {
   width: 3.8rem;
   height: 3.8rem;
@@ -510,6 +505,49 @@ body.dark-mode .theme-toggle-btn .moon-icon {
   font-size: 1.3rem;
   color: var(--text-muted);
   margin-bottom: 0;
+}
+
+/* Milestones & Education Grid */
+.milestones-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  margin-top: 1.2rem;
+}
+
+.milestone-block {
+  background: var(--bg-color);
+  border: 1px solid var(--border-color);
+  padding: 1.5rem;
+  border-radius: 1.2rem;
+}
+
+.milestone-block h4 {
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin-bottom: 0.8rem;
+  color: var(--accent-color);
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.milestone-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.milestone-list li {
+  font-size: 1.35rem;
+  color: var(--text-color);
+  line-height: 1.5;
+}
+
+.milestone-list li strong {
+  color: var(--text-color);
+  font-weight: 600;
 }
 
 /* Projects Grid */
